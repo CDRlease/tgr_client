@@ -19,4 +19,4 @@ Expected manifest contract:
 - `sourceRepo` is `JiepengTan/tg_client`
 - `bundles` contains exactly one entry
 - the bundle entry is `client-any-any.zip` with `os=any` and `arch=any`
-- the bundle validation requires `README.md` to exist after unzip
+- the bundle validation requires `client/README.md` to exist after unzip
